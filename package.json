@@ -1,0 +1,12 @@
+{
+  "name": "foobar",
+  "version": "1.0",
+  "repo": "gcalvojp/foobar",
+  "description": "Foobar",
+  "keywords": ["foo", "bar", "foobar"],
+  "license": "MIT",
+  "dependencies": {
+    "gcalvojp/test": "0.2.3",
+    "gcalvojp/test.wiki": "*"
+  }
+}
